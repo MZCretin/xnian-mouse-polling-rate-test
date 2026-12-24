@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mouse Polling Rate Test</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Mouse Polling Rate Test</h1>
+        <p>
+          Move your mouse to estimate the event rate in Hz. Inspect sample count
+          and average time between browser movement events.
+        </p>
+        <a
+          href="https://xnian.app/tests/mouse-polling-rate-test/?utm_source=github&utm_medium=referral&utm_campaign=mouse_polling_rate_test"
+          >Try the live online demo</a
+        >
+      </header>
+      <section class="tool" data-polling data-astro-cid-qb7nh6c6>
+        <div class="stage" data-area data-astro-cid-qb7nh6c6>
+          <strong dir="ltr" data-astro-cid-qb7nh6c6
+            ><span data-rate data-astro-cid-qb7nh6c6>–</span> Hz</strong
+          >
+          <p class="stage-hint" data-astro-cid-qb7nh6c6>
+            Move the mouse in circles inside this area
+          </p>
+          <i hidden data-astro-cid-qb7nh6c6></i>
+        </div>
+        <div class="tool-body" data-astro-cid-qb7nh6c6>
+          <dl class="stats" data-astro-cid-qb7nh6c6>
+            <div data-astro-cid-qb7nh6c6>
+              <dt data-astro-cid-qb7nh6c6>Observed event rate</dt>
+              <dd data-hz data-astro-cid-qb7nh6c6>–</dd>
+            </div>
+            <div data-astro-cid-qb7nh6c6>
+              <dt data-astro-cid-qb7nh6c6>Mean interval</dt>
+              <dd data-gap data-astro-cid-qb7nh6c6>–</dd>
+            </div>
+            <div data-astro-cid-qb7nh6c6>
+              <dt data-astro-cid-qb7nh6c6>Intervals sampled</dt>
+              <dd data-samples data-astro-cid-qb7nh6c6>0</dd>
+            </div>
+          </dl>
+          <div class="tool-row" data-astro-cid-qb7nh6c6>
+            <button class="button secondary" data-reset data-astro-cid-qb7nh6c6>
+              Reset
+            </button>
+            <p data-astro-cid-qb7nh6c6>
+              Browser event timing can differ from USB polling. Keep moving for
+              a stable estimate.
+            </p>
+          </div>
+        </div>
+      </section>
+      <footer>
+        <a
+          href="https://xnian.app/tests/mouse-polling-rate-test/?utm_source=github&utm_medium=referral&utm_campaign=mouse_polling_rate_test"
+          >Made by XNian Studio</a
+        >
+      </footer>
+    </main>
+  </body>
+</html>
